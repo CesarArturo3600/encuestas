@@ -1,0 +1,55 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+virtualservice/
+
+# Archivos de activación
+activate.bat
+activate.ps1
+activate.sh
+*/Scripts/activate
+*/Scripts/activate.bat
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos ejecutables (EXCLUIR TODOS incluyendo cloudflared.exe)
+*.exe
+
+# Carpeta de uploads
+uploads/
+
+*.bat
+!run.bat
+
+
+# Husky
+.husky/
+.huskyrc
+
+node_modules/
+dist/
+package-lock.json
+yarn.lock
+
+
